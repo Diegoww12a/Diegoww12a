@@ -47,24 +47,6 @@ Tenho **18 anos** e já entreguei mais de **10 projetos para clientes reais**: l
 
 ---
 
-### 📌 Projetos em destaque
-
-| | Projeto | Descrição | Stack |
-|:--:|---|---|---|
-| 📊 | **[França — Painel Administrativo](https://francagestao.netlify.app/)** · [código](https://github.com/Diegoww12a/francagestao) | Sistema full-stack: autenticação com bcrypt, dashboard com gráficos e API Node sobre PostgreSQL | `React` `TypeScript` `Node` `PostgreSQL` |
-| 🎮 | **[GOAT — Plataforma Competitiva](https://goatbattleroyalefake2026.netlify.app/)** · [código](https://github.com/Diegoww12a/Goat2026) | Portal de campeonatos com ranking de temporada, loja, perfis de jogador e planos | `React` `Vite` `Tailwind` |
-| ⚡ | **[Hotz Performance](https://hotzperformance.netlify.app/)** · [código](https://github.com/Diegoww12a/TrindaBoost) | Landing page de serviço focada em conversão, com páginas de termos e política | `Vite` `Tailwind` |
-| 🧪 | **[Nxfox](https://nxfoxcpx.netlify.app/)** · [código](https://github.com/Diegoww12a/Nxfox) | Projeto **fictício de estudo** — landing page e loja demonstrativa. Nada é vendido ou distribuído. | `Vite` `Tailwind` |
-| 🌐 | **[Portfólio Pessoal](https://port-foliodiego.netlify.app/)** · [código](https://github.com/Diegoww12a/portf-lio) | Apresentação, projetos e contato em página única, sem framework pesado | `Vite` `Tailwind` |
-
-<div align="center">
-
-➡️ [Ver todos os repositórios](https://github.com/Diegoww12a?tab=repositories)
-
-</div>
-
----
-
 ### 📈 Estatísticas do GitHub
 
 <div align="center">
@@ -100,9 +82,6 @@ Estou **disponível para projetos freelance** — me chama por qualquer um dos c
 </a>
 <a href="https://instagram.com/diego_gls">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://port-foliodiego.netlify.app/">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-111114?style=for-the-badge&logo=googlechrome&logoColor=eeeef0"/>
 </a>
 
 </div>
